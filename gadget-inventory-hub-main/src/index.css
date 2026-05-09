@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 96%;
+    --foreground: 0 0% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 18%;
+
+    --primary: 191 63% 33%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 100% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 92%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 191 63% 95%;
+    --accent-foreground: 191 63% 33%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 92%;
+    --input: 0 0% 89%;
+    --ring: 191 63% 33%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 191 63% 33%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 191 63% 33%;
+    --sidebar-accent: 191 63% 28%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 191 50% 40%;
+    --sidebar-ring: 0 0% 100%;
+
+    /* Custom tokens */
+    --volt-teal: 191 63% 33%;
+    --volt-orange: 20 100% 60%;
+    --volt-charcoal: 0 0% 18%;
+    --volt-light: 0 0% 96%;
+    --volt-card-shadow: 0 12px 24px -8px rgba(0,0,0,0.08);
+    --volt-card-shadow-hover: 0 16px 32px -8px rgba(0,0,0,0.12);
+    --volt-transition: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .dark {
+    --background: 220 15% 10%;
+    --foreground: 0 0% 92%;
+    --card: 220 15% 14%;
+    --card-foreground: 0 0% 92%;
+    --popover: 220 15% 14%;
+    --popover-foreground: 0 0% 92%;
+    --primary: 191 63% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 100% 60%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 15% 18%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 191 63% 18%;
+    --accent-foreground: 191 63% 70%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 191 63% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .volt-shadow {
+    box-shadow: var(--volt-card-shadow);
+  }
+  .volt-shadow-hover {
+    box-shadow: var(--volt-card-shadow-hover);
+  }
+  .volt-transition {
+    transition: all 200ms var(--volt-transition);
+  }
+  .font-mono-tabular {
+    font-variant-numeric: tabular-nums;
+    font-family: 'Geist Mono', 'SF Mono', 'Fira Code', monospace;
+  }
+}
